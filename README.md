@@ -2,12 +2,12 @@
 
 **Free practice for Tamil Nadu State Board (Samacheer Kalvi) students and TNPSC aspirants: in Tamil and English, no login.**
 
-🌐 **[tnonlinetest.com](https://tnonlinetest.com)** · [தமிழ்](https://tnonlinetest.com/ta) · [WhatsApp Channel](https://whatsapp.com/channel/0029Vb9NUrR8PgsD83Hq7V46)
+🌐 **[tnonlinetest.com](https://tnonlinetest.com/en)** · [தமிழ்](https://tnonlinetest.com/ta) · [WhatsApp Channel](https://whatsapp.com/channel/0029Vb9NUrR8PgsD83Hq7V46)
 
 ---
 
-### 📘 Class 12: all 23 subjects
-8,522 book-back and additional one-mark questions, chapter-wise, each with an answer and explanation.
+### 📘 Class 12
+8,522 one-mark questions, chapter by chapter, each with an answer and explanation.
 
 [Physics](https://tnonlinetest.com/en/12th-book-back-questions/physics-mcq) ·
 [Chemistry](https://tnonlinetest.com/en/12th-book-back-questions/chemistry-mcq) ·
@@ -20,18 +20,38 @@
 [Economics](https://tnonlinetest.com/en/12th-book-back-questions/economics-mcq) ·
 [All subjects →](https://tnonlinetest.com/en/12th-book-back-questions)
 
-### 📝 Previous year question papers
-193 solved Class 12 and Class 10 public exam papers, as online tests and downloadable PDFs.
-→ [Question papers](https://tnonlinetest.com/en/previous-year-question-papers)
+### 📗 Class 10
+1,771 one-mark questions with answers and explanations.
 
-### 🧪 12th Practicals: Virtual Lab
-132 experiments across 10 subjects. Take readings on a simulated apparatus, fill the observation table, calculate the result, and practise viva questions.
-→ [Virtual Lab](https://tnonlinetest.com/en/12th-practicals)
+[Maths](https://tnonlinetest.com/en/10th-book-back-questions/maths-mcq) ·
+[Science](https://tnonlinetest.com/en/10th-book-back-questions/science-mcq) ·
+[Social Science](https://tnonlinetest.com/en/10th-book-back-questions/social-science-mcq) ·
+[English](https://tnonlinetest.com/en/10th-book-back-questions/english-mcq) ·
+[All subjects →](https://tnonlinetest.com/en/10th-book-back-questions)
+
+### 📝 Previous year question papers
+193 public exam papers for Classes 10 and 12, as online tests with answers.
+
+[Class 12 papers](https://tnonlinetest.com/en/12th-previous-year-question-papers) ·
+[Class 10 papers](https://tnonlinetest.com/en/10th-previous-year-question-papers) ·
+[Class 12 half-yearly](https://tnonlinetest.com/en/12th-half-yearly-question-papers) ·
+[Class 10 half-yearly](https://tnonlinetest.com/en/10th-half-yearly-question-papers)
+
+### 🧪 Class 12 practicals: virtual lab
+Take readings on a simulated apparatus, fill in the observation table and practise viva questions.
+→ [Virtual lab](https://tnonlinetest.com/en/12th-practicals)
 
 ### 🏛️ TNPSC Group 4
 Unit-wise tests, full mock tests and 21 previous year papers (2011–2025).
-→ [Group 4 preparation](https://tnonlinetest.com/en/tnpsc-group-4)
+
+[Group 4 home](https://tnonlinetest.com/en/tnpsc-group-4) ·
+[Question papers](https://tnonlinetest.com/en/tnpsc-previous-year-question-papers) ·
+[Question analysis by unit, 2011–2025](https://tnonlinetest.github.io/tnpsc-mock-test-resources/)
+
+### 🎓 After Class 12
+Courses, entrance exams and career options for each Class 12 group.
+→ [After 12th guide](https://tnonlinetest.com/en/after-12th)
 
 ---
 
-<sub>Content follows the Tamil Nadu State Board textbooks. TN Online Test is an independent free resource and is not affiliated with the Government of Tamil Nadu, DGE or TNPSC.</sub>
+TN Online Test is an independent free resource. It follows the Tamil Nadu State Board textbooks and is not connected with the Government of Tamil Nadu, DGE or TNPSC.

@@ -40,7 +40,8 @@ description: "Free one-mark tests, solved question papers and a virtual lab for 
 [Class 12 papers](https://tnonlinetest.com/en/12th-previous-year-question-papers) ·
 [Class 10 papers](https://tnonlinetest.com/en/10th-previous-year-question-papers) ·
 [Class 12 half-yearly](https://tnonlinetest.com/en/12th-half-yearly-question-papers) ·
-[Class 10 half-yearly](https://tnonlinetest.com/en/10th-half-yearly-question-papers)
+[Class 10 half-yearly](https://tnonlinetest.com/en/10th-half-yearly-question-papers) ·
+[12th Maths one-mark questions by chapter, 2020–2026](https://tnonlinetest.github.io/tnonlinetest/12th-maths-one-mark-questions-by-chapter.html)
 
 ### 🧪 Class 12 practicals: virtual lab
 Take readings on a simulated apparatus, fill in the observation table and practise viva questions.
